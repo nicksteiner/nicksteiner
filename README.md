@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Nick 👋
 
-<!--
-**nicksteiner/nicksteiner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Research Assistant Professor** at The City College of New York
+Department of Earth and Atmospheric Sciences
 
-Here are some ideas to get you started:
+I study how radar and thermal remote sensing captures global water and carbon cycle processes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛰️ Current Projects
+
+| Project | Role | What |
+| :------ | :--: | :--- |
+| **HiFLOWS** | PI | Rapid-tasked commercial SAR (<12 hr latency) for Arctic flood response |
+| **ECOSTRESS Urban Forests** | PI | Thermal time series for NYC heat mitigation and tree stress analytics |
+| **NISAR Wetlands & Freeze/Thaw** | Co-I | Validating L-band SAR algorithms for global wetland and permafrost monitoring |
+| **NASA C-Frames** | Co-I | Surface moisture fields from microwave remote sensing to better understand nitrogen flux |
